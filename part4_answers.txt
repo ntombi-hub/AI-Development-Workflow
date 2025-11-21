@@ -1,0 +1,47 @@
+1. Reflection (5 points)
+What was the most challenging part of the workflow? Why?
+
+The most challenging part of the workflow was the data preprocessing stage. Medical and real-world datasets often contain missing values, inconsistent records, duplicate entries, and class imbalance. Ensuring data quality required multiple steps such as cleaning, encoding, feature engineering, and balancing the dataset. This stage was time-consuming and required careful decision-making to avoid introducing bias or losing important information.
+
+How would you improve your approach with more time/resources?
+
+With more time and resources, I would collaborate with medical professionals to improve feature engineering, use more advanced fairness tools to detect bias, test multiple model types for comparison, and implement automated hyperparameter tuning. Additionally, I would run the system on cloud infrastructure to improve scalability, monitoring, and overall model performance.
+
+2. Workflow Diagram (5 points)
+
+Below is a text-based diagram you can copy into your PDF.
+(You can also turn this into a visual chart.)
+
+        AI DEVELOPMENT WORKFLOW
+
+            ┌───────────────────────┐
+            │   Problem Definition   │
+            └───────────┬───────────┘
+                        ↓
+            ┌───────────────────────┐
+            │    Data Collection     │
+            └───────────┬───────────┘
+                        ↓
+            ┌───────────────────────┐
+            │   Data Preprocessing   │
+            └───────────┬───────────┘
+                        ↓
+            ┌───────────────────────┐
+            │     Model Selection    │
+            └───────────┬───────────┘
+                        ↓
+            ┌───────────────────────┐
+            │     Model Training     │
+            └───────────┬───────────┘
+                        ↓
+            ┌───────────────────────┐
+            │ Validation & Evaluation│
+            └───────────┬───────────┘
+                        ↓
+            ┌───────────────────────┐
+            │       Deployment       │
+            └───────────┬───────────┘
+                        ↓
+            ┌───────────────────────┐
+            │ Monitoring & Updates   │
+            └────────────────────────┘

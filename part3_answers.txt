@@ -1,0 +1,47 @@
+1. Ethics & Bias (10 points)
+How biased training data affects patient outcomes
+
+If the training data contains biases—such as underrepresentation of certain age groups, ethnic groups, or low-income patients—the model may consistently misclassify these groups. For example:
+
+Minority groups may be incorrectly identified as “low risk,” resulting in delayed interventions.
+
+Elderly patients may be flagged too frequently, wasting hospital resources and increasing patient stress.
+
+Gender bias may cause unequal access to follow-up care.
+
+This leads to unequal treatment, potential harm, and erosion of trust between patients and the healthcare system.
+
+Strategy to mitigate this bias
+
+Use fairness-aware machine learning techniques, such as:
+
+Rebalancing the dataset (oversampling underrepresented groups).
+
+Applying fairness metrics (Equal Opportunity, Disparate Impact).
+
+Using tools like IBM AI Fairness 360 to detect and correct bias during preprocessing and model training.
+
+This ensures that predictions remain equitable and ethically sound.
+
+2. Trade-offs (10 points)
+Interpretability vs Accuracy in Healthcare
+
+In healthcare, clinicians must understand why the model makes a prediction.
+
+Models like Logistic Regression and Decision Trees are highly interpretable but may lack accuracy.
+
+Models like Gradient Boosting or Neural Networks are more accurate but difficult for clinicians to interpret.
+
+Because patient safety is critical, hospitals often prefer interpretable models, even if they sacrifice some accuracy, to ensure trust and transparency.
+
+Impact of limited computational resources on model selection
+
+If the hospital has limited computing power or relies on older systems:
+
+Lightweight models (Logistic Regression, Random Forest) are preferred.
+
+Heavy models (Neural Networks, XGBoost, deep learning) may be too slow or too costly to run.
+
+Real-time prediction latency becomes a problem with complex models.
+
+Therefore, resource constraints often push organizations to choose simpler, faster models, even if they are slightly less accurate.

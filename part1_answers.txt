@@ -1,0 +1,83 @@
+1. Problem Definition (6 points)
+Hypothetical AI Problem
+
+Predicting student dropout rates in a university.
+
+Objectives (3)
+
+Identify students at high risk of dropping out early.
+
+Support academic advisors with data-driven intervention insights.
+
+Reduce overall dropout rates and improve student success.
+
+Stakeholders (2)
+
+University administrators
+
+Academic advisors
+
+KPI (1)
+
+Dropout Prediction Accuracy (%) — measures how well the model predicts at-risk students.
+
+2. Data Collection & Preprocessing (8 points)
+Data Sources (2)
+
+Academic records (GPA, attendance, exam scores).
+
+LMS activity logs (logins, time spent on materials, assignment submissions).
+
+Potential Bias (1)
+
+Students with limited internet access may appear inactive in LMS data, causing biased predictions that unfairly label them as “at risk.”
+
+Preprocessing Steps (3)
+
+Handle missing values using median or mean imputation.
+
+Normalize numerical features such as GPA or attendance.
+
+Encode categorical variables (e.g., program type, year of study).
+
+3. Model Development (8 points)
+Chosen Model
+
+Random Forest Classifier.
+
+Justification
+
+It performs well on structured data, handles both numerical and categorical variables, reduces overfitting, and provides feature importance for interpretability.
+
+Data Splitting Strategy
+
+70% Training
+
+15% Validation
+
+15% Testing
+
+Hyperparameters to Tune (2)
+
+n_estimators – controls the number of trees, affecting accuracy and stability.
+
+max_depth – limits tree growth to prevent overfitting.
+
+4. Evaluation & Deployment (8 points)
+Evaluation Metrics (2)
+
+Accuracy: Measures overall correctness of predictions.
+
+F1-Score: Useful when dropout data is imbalanced, balancing precision and recall.
+
+Concept Drift
+
+Changes in student behavior or institutional policies over time that affect model performance.
+
+Monitoring Concept Drift
+
+Track model accuracy monthly, retrain with new data, and use drift detection tools (e.g., DDM or ADWIN).
+
+Deployment Challenge
+
+Scalability — the system must serve predictions for thousands of students without delays.

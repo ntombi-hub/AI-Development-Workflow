@@ -1,0 +1,117 @@
+1. Problem Scope (5 points)
+Problem Definition
+
+The hospital wants to predict which patients are likely to be readmitted within 30 days of discharge so that clinicians can intervene early and improve patient outcomes.
+
+Objectives
+
+Identify high-risk patients before readmission occurs.
+
+Reduce avoidable readmissions and improve hospital efficiency.
+
+Support clinicians with data-driven decision-making tools.
+
+Stakeholders
+
+Doctors and nurses
+
+Hospital administrators
+
+Patients
+
+Insurance providers
+
+2. Data Strategy (10 points)
+Proposed Data Sources
+
+Electronic Health Records (EHR) — diagnosis history, vitals, medications, length of stay.
+
+Demographic Data — age, gender, socioeconomic background, lifestyle habits.
+
+Ethical Concerns (2)
+
+Patient Privacy: Medical data is sensitive and must be protected from unauthorized access.
+
+Bias Against Vulnerable Groups: Older patients or minority groups may be over- or under-represented, leading to unfair predictions.
+
+Preprocessing Pipeline
+1. Data Cleaning
+
+Fill missing values (e.g., vitals, lab results).
+
+Remove duplicate or inconsistent patient entries.
+
+2. Encoding
+
+Convert categorical variables (diagnosis codes, gender) into numerical format using one-hot encoding or label encoding.
+
+3. Normalization
+
+Scale continuous features like blood pressure, age, and cholesterol levels.
+
+4. Feature Engineering
+
+Number of previous admissions
+
+Counts of chronic conditions
+
+Medication totals
+
+Length of last hospital stay
+
+5. Handle Class Imbalance
+
+Use SMOTE (Synthetic Minority Oversampling) or oversampling to balance readmitted vs not-readmitted patients.
+
+3. Model Development (10 points)
+Chosen Model
+
+Gradient Boosting Classifier
+
+Justification
+
+Performs well on structured medical data
+
+Captures complex patterns
+
+Robust to overfitting when tuned properly
+
+High predictive performance in classification tasks like readmission prediction
+
+Hypothetical Confusion Matrix
+	Predicted Readmission	Predicted No Readmission
+Actual Readmission	90	30
+Actual No Readmission	20	110
+Precision & Recall Calculations
+
+Precision = 90 / (90 + 20) = 0.818
+
+Recall = 90 / (90 + 30) = 0.750
+
+4. Deployment (10 points)
+Integration Steps
+
+Convert model into an API using Flask or FastAPI.
+
+Connect the API with the hospital’s EHR system.
+
+Build a dashboard that displays readmission risk scores to clinicians.
+
+Set up authentication and encryption to protect patient data.
+
+Add a monitoring pipeline to track performance and drift.
+
+Regulation Compliance (HIPAA or Similar)
+
+Encrypt all patient data at rest and in transit.
+
+Use strict access control and role-based permissions.
+
+Maintain audit logs for every data access.
+
+Remove personal identifiers in training data (de-identification).
+
+5. Optimization (5 points)
+Method to Address Overfitting
+
+Use early stopping — stop training when validation error stops improving to prevent the model from overfitting the training data.
